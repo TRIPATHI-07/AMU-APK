@@ -1777,12 +1777,12 @@
        * Update downloadUrl here OR keep a version.json file beside index.html.
        */
       const APP_CONFIG = {
-        versionName: "1.8",
+        versionName: "1.7",
         versionCode: 9,
-        fileSize: "~36 MB",
+        fileSize: "~41.9 MB",
         minAndroid: "Android 7.0+",
         updatedAt: "December 2026",
-        downloadUrl: "" // Set your MediaFire / SourceForge / direct APK URL here or in version.json
+        downloadUrl: "https://github.com/TRIPATHI-07/AMU-APK/releases/download/v1.7/AMUJ-Z.apk" // Set your MediaFire / SourceForge / direct APK URL here or in version.json
       };
 
       const isValidHttpUrl = (url) => {
@@ -1794,7 +1794,7 @@
       const applyConfig = (cfg) => {
         const ver = cfg.versionName
           ? (String(cfg.versionName).startsWith("v") ? String(cfg.versionName) : "v" + cfg.versionName)
-          : "v1.8";
+          : "v1.7";
 
         document.querySelectorAll(".js-version-label").forEach((el) => { el.textContent = ver; });
 
