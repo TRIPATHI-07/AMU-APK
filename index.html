@@ -1813,9 +1813,10 @@
 
         document.querySelectorAll(".js-download-trigger").forEach((btn) => {
           if (liveUrl) {
-            btn.setAttribute("href", liveUrl);
-            btn.setAttribute("target", "_blank");
-            btn.setAttribute("rel", "noopener noreferrer");
+           btn.setAttribute("href", liveUrl);
+           btn.removeAttribute("target");
+           btn.setAttribute("download", "");
+            
           } else {
             btn.setAttribute("href", "#download");
             btn.removeAttribute("target");
